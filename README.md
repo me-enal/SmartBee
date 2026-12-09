@@ -1,2 +1,2 @@
-# SmaetBee
+# SmartBee
 Smart Beekeeping Monitoring System
