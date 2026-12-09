@@ -1,0 +1,22 @@
+
+temperature,humidity,weight,bee_activity,health_status
+34,60,30,350,Healthy
+35,62,32,380,Healthy
+33,55,35,400,Healthy
+34,58,31,370,Healthy
+36,65,33,340,Healthy
+35,60,29,390,Healthy
+33,62,34,410,Healthy
+36,63,30,360,Healthy
+34,57,32,420,Healthy
+35,64,31,380,Healthy
+40,85,22,100,At Risk
+39,82,24,120,At Risk
+41,88,20,90,At Risk
+40,80,23,110,At Risk
+39,86,21,130,At Risk
+42,90,19,80,At Risk
+40,83,22,105,At Risk
+41,87,20,95,At Risk
+39,84,23,115,At Risk
+42,89,18,85,At Risk
